@@ -1,0 +1,6 @@
+{
+  "name": "Aurora Clinic - Portfólio de Engenharia",
+  "description": "Estudo de caso técnico de alta performance e engenharia do sistema de filas em tempo real para a Aurora Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

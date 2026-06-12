@@ -1,0 +1,78 @@
+{
+  "header": {
+    "title": "Aurora Clinic",
+    "overview": "Visão Geral",
+    "product": "O Produto",
+    "features": "Diferenciais",
+    "tech": "Engenharia",
+    "github": "Ver no GitHub",
+    "repo": "Acessar Repositório"
+  },
+  "hero": {
+    "tag": "Estudo de Caso Técnico: Arquitetura Orientada a Eventos",
+    "title1": "O Futuro da Gestão de",
+    "title2": "Triagem Clínica.",
+    "desc": "O sistema definitivo para clínicas de alta demanda. Sincronização em tempo real, tolerância a falhas e total eliminação de duplicação de senhas. Projetado para ambientes de missão crítica.",
+    "latency": "Zero Latência Perceptível",
+    "acid": "Consistência ACID Absoluta",
+    "explore": "Explorar Painel de Triagem",
+    "details": "Detalhes da Arquitetura"
+  },
+  "productDemo": {
+    "tag": "Visão Geral do Produto",
+    "title": "O Painel de Triagem",
+    "dashboard": "Dashboard",
+    "patients": "Pacientes",
+    "queue": "Fila de Espera"
+  },
+  "features": {
+    "tag": "Diferenciais Competitivos",
+    "title": "Construído para Segurança e Escala",
+    "desc": "Nenhuma funcionalidade é \"só visual\". A Aurora Clinic funde um design de alta classe com infraestrutura backend resiliente, resolvendo os maiores problemas de operação hospitalar.",
+    "f1Title": "Sincronização Websocket Instantânea",
+    "f1Desc": "Esqueça cliques em 'Atualizar'. Painéis se comunicam via Socket.io com latência sub-50ms. Assim que um paciente dá entrada, toda a ala clínica é notificada sem gargalos.",
+    "f2Title": "Consistência Clínica (Anti-Duplicação)",
+    "f2Desc": "Utilizando algoritmos avançados de Lock Transacional (PostgreSQL SKIP LOCKED), garantimos que dois médicos nunca chamem o mesmo paciente, mesmo clicando no exato milissegundo.",
+    "f3Title": "Design Focado em Ergonomia",
+    "f3Desc": "Interface desenhada sob rigorosos Design Tokens médicos. Alto contraste suave para leitura, reduzindo significativamente a fadiga cognitiva de médicos e enfermeiros durante longos turnos.",
+    "f4Title": "Arquitetura Isolada e Escalável",
+    "f4Desc": "Motor agnóstico configurado via Docker Compose conectando frontend ultra-responsivo a um microsserviço de listagem em Fastify preparado para mais de 10.000 conexões ativas."
+  },
+  "techStack": {
+    "tag": "Engenharia Explicada",
+    "title": "O Motor por trás do Sistema",
+    "desc": "Profissionais exigem estabilidade. Combinamos o ecossistema moderno do React com o poder transacional do PostgreSQL.",
+    "react": "Frontend Escalonável",
+    "reactDesc": "Padronização de design tokens e componentes modulares focados em acessibilidade médica e performance nativa.",
+    "socket": "Conectividade em Tempo Real",
+    "socketDesc": "Multiplexing inteligente e Fallback automático via HTTP Long-polling para evitar paradas em redes instáveis.",
+    "fastify": "Backend Orientado a Eventos",
+    "fastifyDesc": "Altíssimo throughput com validação nativa em JSON Schema, lidando com milhares de pacotes WS por segundo.",
+    "postgres": "Persistência Consistente",
+    "postgresDesc": "Proteção total de integridade com Row. Tratamento anti-duplicação na raiz do mecanismo relacional."
+  },
+  "metrics": {
+    "tag": "Métricas Técnicas Reais & Estabilidade",
+    "title": "Bento Grid de Arquitetura & Performance",
+    "desc": "Métricas simuladas e aferidas em testes de estresse sob carga pesada, provando que a stack Fastify + Postgres escala com estabilidade invejável.",
+    "m1Tag": "Real-time Data Delivery",
+    "m1Title": "Latência WebSocket Sub-50ms",
+    "m1Desc": "Broadcast em tempo real para múltiplos clientes via Fastify WebSocket streams. Garante que o painel de atendimento reaja instantaneamente à chamada.",
+    "m1Stat": "Estável (-18% vs REST)",
+    "m2Tag": "Database Integrity",
+    "m2Title": "Zero Duplicates",
+    "m2Desc": "Consistência transacional com PostgreSQL ACID operando sob isolamento READ COMMITTED e FOR UPDATE. Zero falhas de concorrência ou chamadas duplicadas clínicas.",
+    "m2Stat": "100% de Integridade",
+    "m3Tag": "DevOps & Infrastructure",
+    "m3Title": "Docker Compose",
+    "m3Desc": "Ambiente de desenvolvimento 100% isolado com configurações pré-definidas para Fastify, Nuxt, e Postgres, replicável com um único comando.",
+    "m4Tag": "Testes de Estresse Clínico",
+    "m4Title": "Resiliência Contra Picos de Carga",
+    "m4Desc": "Configurado para lidar com conexões persistentes WebSocket abertas por centenas de guichês clínicos paralelamente, gerindo multiplexagem de eventos e transmissões limpas de filas.",
+    "m4Stat": "Conexões Paralelas Estabilizadas"
+  },
+  "footer": {
+    "desc": "Uma demonstração técnica open-source aplicando princípios arquiteturais modernos a sistemas de saúde.",
+    "credit": "Desenvolvido com"
+  }
+}

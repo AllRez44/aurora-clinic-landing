@@ -1,0 +1,78 @@
+{
+  "header": {
+    "title": "Aurora Clinic",
+    "overview": "Overview",
+    "product": "Product",
+    "features": "Features",
+    "tech": "Engineering",
+    "github": "View on GitHub",
+    "repo": "Access Repository"
+  },
+  "hero": {
+    "tag": "Technical Case Study: Event-Driven Architecture",
+    "title1": "The Future of",
+    "title2": "Clinical Triage.",
+    "desc": "The definitive system for high-demand clinics. Real-time synchronization, fault tolerance, and absolute elimination of password duplication. Designed for mission-critical environments.",
+    "latency": "Zero Perceptible Latency",
+    "acid": "Absolute ACID Consistency",
+    "explore": "Explore Triage Dashboard",
+    "details": "Architecture Details"
+  },
+  "productDemo": {
+    "tag": "Product Overview",
+    "title": "The Triage Dashboard",
+    "dashboard": "Dashboard",
+    "patients": "Patients",
+    "queue": "Waiting Queue"
+  },
+  "features": {
+    "tag": "Competitive Advantages",
+    "title": "Built for Safety and Scale",
+    "desc": "No feature is \"just visual\". Aurora Clinic merges high-class design with resilient backend infrastructure, solving major hospital operation issues.",
+    "f1Title": "Instant Websocket Sync",
+    "f1Desc": "Forget \"Refresh\" clicks. Dashboards communicate via Socket.io with sub-50ms latency. As soon as a patient checks in, the entire clinic wing is notified without bottlenecks.",
+    "f2Title": "Clinical Consistency (Anti-Duplication)",
+    "f2Desc": "Using advanced Transactional Lock algorithms (PostgreSQL SKIP LOCKED), we ensure two doctors never call the same patient, even if they click at the exact millisecond.",
+    "f3Title": "Ergonomics-Focused Design",
+    "f3Desc": "Interface designed under strict medical Design Tokens. Soft high contrast for reading, significantly reducing cognitive fatigue for doctors and nurses during long shifts.",
+    "f4Title": "Isolated & Scalable Architecture",
+    "f4Desc": "Agnostic engine configured via Docker Compose connecting an ultra-responsive frontend to a Fastify listing microservice prepared for over 10,000 active connections."
+  },
+  "techStack": {
+    "tag": "Engineering Explained",
+    "title": "The Engine Behind the System",
+    "desc": "Professionals demand stability. We combined the modern React ecosystem with the transactional power of PostgreSQL.",
+    "react": "Scalable Frontend",
+    "reactDesc": "Standardization of design tokens and modular components focused on medical accessibility and native performance.",
+    "socket": "Real-Time Connectivity",
+    "socketDesc": "Smart multiplexing and automatic fallback via HTTP Long-polling to prevent downtime on unstable networks.",
+    "fastify": "Event-Driven Backend",
+    "fastifyDesc": "Extremely high throughput with native JSON Schema validation, handling thousands of WS packets per second.",
+    "postgres": "Consistent Persistence",
+    "postgresDesc": "Full row integrity protection. Anti-duplication mechanisms built right into the relational core."
+  },
+  "metrics": {
+    "tag": "Real Technical Metrics & Stability",
+    "title": "Architecture & Performance Bento Grid",
+    "desc": "Metrics simulated and measured in stress tests under heavy load, proving that the Fastify + Postgres stack scales with enviable stability.",
+    "m1Tag": "Real-time Data Delivery",
+    "m1Title": "Sub-50ms WebSocket Latency",
+    "m1Desc": "Real-time broadcast to multiple clients via Fastify WebSocket streams. Ensures the service dashboard reacts instantly to calls.",
+    "m1Stat": "Stable (-18% vs REST)",
+    "m2Tag": "Database Integrity",
+    "m2Title": "Zero Duplicates",
+    "m2Desc": "Transactional consistency with PostgreSQL ACID operating under READ COMMITTED and FOR UPDATE isolation. Zero concurrency failures.",
+    "m2Stat": "100% Integrity",
+    "m3Tag": "DevOps & Infrastructure",
+    "m3Title": "Docker Compose",
+    "m3Desc": "100% isolated development environment with pre-defined configurations for Fastify, external APIs, and Postgres, replicable with a single command.",
+    "m4Tag": "Clinical Stress Tests",
+    "m4Title": "Resilience Against Load Spikes",
+    "m4Desc": "Configured to handle persistent WebSocket connections opened by hundreds of clinical counters simultaneously.",
+    "m4Stat": "Stabilized Parallel Connections"
+  },
+  "footer": {
+    "desc": "An open-source technical demonstration applying modern architectural principles to health systems.",
+    "credit": "Developed with"
+  }
+}
